@@ -78,6 +78,9 @@ API documentation: http://localhost:8000/docs
 | `SUPABASE_ANON_KEY` | Yes | Supabase anonymous key |
 | `OPENAI_API_KEY` | No | OpenAI API key (Edge TTS is used by default) |
 
-## License
+## License / ライセンス
 
-MIT
+[AGPL-3.0](LICENSE). Copyright (C) 2026 koach08. See [CONTRIBUTING.md](CONTRIBUTING.md) to contribute.
+Versions published earlier under the MIT License remain available under MIT.
+
+AGPL-3.0 で公開しています。協力方法は [CONTRIBUTING.md](CONTRIBUTING.md) をご覧ください。以前 MIT で公開した版は、引き続き MIT で利用できます。
